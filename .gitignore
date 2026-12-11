@@ -1,0 +1,6 @@
+images/
+_old_download/
+organize.py
+place_images.py
+prepare_deploy.py
+*.bak
