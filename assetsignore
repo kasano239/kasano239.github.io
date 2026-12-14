@@ -1,0 +1,8 @@
+tools/
+data/
+*.py
+wrangler.jsonc
+.assetsignore
+.gitignore
+.nojekyll
+CNAME
