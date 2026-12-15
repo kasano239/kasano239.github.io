@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://asgardchronicle.com/sitemap.xml
+Sitemap: https://asgardchronicle.asgrd-site.workers.dev/sitemap.xml

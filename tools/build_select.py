@@ -34,8 +34,8 @@ def page(path, title, desc, body, tag=""):
     h = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{esc(desc)}">', h)
     h = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{esc(title)} - アースガルズ・クロニクル">', h)
     h = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{esc(desc)}">', h)
-    h = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="https://asgardchronicle.com{path}">', h)
-    h = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="https://asgardchronicle.com{path}">', h)
+    h = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="https://asgardchronicle.asgrd-site.workers.dev{path}">', h)
+    h = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="https://asgardchronicle.asgrd-site.workers.dev{path}">', h)
     h = re.sub(r'<meta property="og:image" content=".*?">\n?', "", h)
     h = re.sub(r'<ul class="site-nav">.*?</ul>', nav(path), h, flags=re.S)
     sub = f"<p>{esc(tag)}</p>" if tag else ""
