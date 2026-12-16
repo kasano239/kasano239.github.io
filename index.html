@@ -19,6 +19,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
+<style>
+  .news { max-width: 720px; margin: 0 auto; padding: 32px 28px; }
+  .news h2 { font-size: 1.2rem; margin: 0 0 12px; text-align: center; }
+  .news ul { list-style: none; margin: 0; padding: 0; }
+  .news li { display: flex; flex-wrap: wrap; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid rgba(201,169,106,.3); }
+  .news time { color: #c9a96a; font-variant-numeric: tabular-nums; }
+</style>
 </head>
 <body class="top">
 
@@ -49,6 +56,16 @@
 </div>
 
 <main>
+  <div class="top-band deep">
+    <section class="news">
+      <h2>更新情報</h2>
+      <ul>
+        <!-- 新しいものを一番上に追加。3〜5件を超えたら下から消す -->
+        <li><time datetime="2026-12-16">2026.12.16</time><a href="/gallery/">ギャラリーに章の目次を追加しました</a></li>
+        <li><time datetime="2026-12-13">2026.12.13</time><span>サイトを移転しました</span></li>
+      </ul>
+    </section>
+  </div>
   <div class="top-band">
     <section class="in" style="max-width:1100px;margin:0 auto;padding:64px 28px">
       <h2>二つの物語</h2>
@@ -96,7 +113,7 @@
       <ul class="chars">
         <li><img src="/img/top-miho.webp" width="800" height="1000" alt="竜の巫女" loading="lazy"><h3>竜の巫女</h3><p>世界を救った存在。</p></li>
         <li><img src="/img/top-kuroha.webp" width="800" height="1000" alt="もう一人の巫女" loading="lazy"><h3>もう一人の巫女</h3><p>少年の夢に現れる。</p></li>
-        <li><img src="/img/top-miharu .webp" width="800" height="1000" alt="長命の賢者たち" loading="lazy"><h3>長命の賢者たち</h3><p>世界の歴史を知る者。</p></li>
+        <li><img src="/img/top-miharu.webp" width="800" height="1000" alt="長命の賢者たち" loading="lazy"><h3>長命の賢者たち</h3><p>世界の歴史を知る者。</p></li>
         <li><img src="/img/top-kenzoku.webp" width="800" height="1000" alt="街の守護者" loading="lazy"><h3>街の守護者</h3><p>人ならざる守り手。</p></li>
       </ul>
     </section>
