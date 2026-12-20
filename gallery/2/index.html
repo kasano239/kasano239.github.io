@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ギャラリー（第11章〜） - アースガルズ・クロニクル</title>
+<meta name="description" content="「アースガルズ・ガール」第11章以降の章ごとのイラストと、ひとこと解説を集めたギャラリーです。">
+<link rel="canonical" href="https://asgardchronicle.asgrd-site.workers.dev/gallery/2/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="アースガルズ・クロニクル">
+<meta property="og:title" content="ギャラリー（第11章〜） - アースガルズ・クロニクル">
+<meta property="og:description" content="章ごとのイラストと、ひとこと解説を集めたギャラリーです。">
+<meta property="og:url" content="https://asgardchronicle.asgrd-site.workers.dev/gallery/2/">
+<meta property="og:image" content="https://asgardchronicle.asgrd-site.workers.dev/img/gallery/ep1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  .toc { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 640px; margin: 0 auto 32px; padding: 0 16px; }
+  .toc a { padding: 6px 14px; border: 1px solid #c9a96a; border-radius: 4px; color: #e8d5a8; text-decoration: none; }
+  .toc a.new { flex-basis: 100%; text-align: center; background: #c9a96a; color: #131b40; font-weight: 500; }
+  .pager { display: flex; justify-content: center; margin: 40px 0 8px; }
+  .pager a { padding: 10px 24px; border: 1px solid #c9a96a; border-radius: 4px; color: #e8d5a8; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="in">
+    <a class="site-title" href="/">アースガルズ・クロニクル</a>
+    <nav aria-label="メインメニュー">
+      <ul class="site-nav">
+        <li><a href="/">HOME</a></li>
+        <li><a href="/girl/">アースガルズ・ガール</a></li>
+        <li><a href="/world/">世界観</a></li>
+        <li><a href="/characters/">キャラクター</a></li>
+        <li><a href="/ages/">年齢一覧</a></li>
+        <li><a href="/gallery/" aria-current="page">ギャラリー</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head center"><h1>ギャラリー</h1></div>
+<main data-prev="/gallery/" data-prev-label="← 第1〜10章">
+<div class="band alt">
+<!--GALLERY-START-->
+<!-- 章を足すときは、このひな形をコピーし、コメントの外に貼って番号・題名・文章を書き換える（GALLERY-END の行の前に置く）
+<section class="chapter"><h2 class="chap">第11章・題名</h2><div class="row"><img src="/img/gallery/ep11.webp" width="1024" height="576" alt="画像の説明" loading="lazy"><div class="txt"><p>ひとこと解説1</p><p>ひとこと解説2</p></div></div></section>
+-->
+
+<!--GALLERY-START-->
+<section class="chapter"><h2 class="chap">第11章・リアと休日</h2><div class="row"><img src="/img/gallery/ep11.webp" width="1024" height="819" alt="プラネタリウム" loading="lazy"><div class="txt"><p>アースガルズの星座は、元の世界とだいぶ違うようだよ。</p><p>創造神の趣味が反映されている世界で、ものすごく偏っているよ。</p><p>「牡牛座」じゃなくて「お肉座」だよ。</p></div></div></section>
+
+<!--GALLERY-END-->
+<p class="pager"><a href="/gallery/">← 第1〜10章に戻る</a></p>
+</div>
+</main>
+
+<footer class="site-footer">
+  <p class="ai-note">※本サイトに掲載されているイラストはAIにより生成されています。</p>
+  <ul>
+    <li><a href="/privacy-policy/">プライバシーポリシー</a></li>
+    <li><a href="/about/">このサイトについて</a></li>
+    <li><a href="https://x.com/kasano9555451">X（旧Twitter）</a></li>
+    <li><a href="https://kyarapu.com/profile/68442c545cb15fdd1ce9b103">キャラぷ</a></li>
+  </ul>
+  <p>© 2026 アースガルズ・クロニクル</p>
+</footer>
+
+<script>
+  // 章の見出しから目次を自動で作る（章番号は見出しの「第◯章」から読み取る）
+  const main = document.querySelector('main');
+  const heads = [...document.querySelectorAll('h2.chap')];
+  if (heads.length) {
+    const toc = document.createElement('nav');
+    toc.className = 'toc';
+    toc.setAttribute('aria-label', '章の目次');
+    const link = (href, text, cls = '') => {
+      const a = document.createElement('a');
+      a.href = href;
+      a.textContent = text;
+      a.className = cls;
+      toc.append(a);
+    };
+    const nums = heads.map((h, i) => {
+      const m = h.textContent.match(/第(\d+)章/);
+      const n = m ? m[1] : String(i + 1);
+      h.id = 'ch' + n;
+      h.style.scrollMarginTop = '16px';
+      return n;
+    });
+    const last = heads[heads.length - 1];
+    // 次のページがあるときは「最新」ボタンをそちらへ、なければこのページの最後の章へ
+    if (main.dataset.next) link(main.dataset.next, main.dataset.nextLabel, 'new');
+    else link('#' + last.id, '最新：' + last.textContent, 'new');
+    if (main.dataset.prev) link(main.dataset.prev, main.dataset.prevLabel);
+    heads.forEach((h, i) => link('#' + h.id, nums[i] + '章'));
+    heads[0].closest('section').before(toc);
+    // 「#ch9」付きのURLで直接開いた場合も、その章へ移動する
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+</script>
+
+</body>
+</html>
