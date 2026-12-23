@@ -55,6 +55,7 @@
 
 <!--GALLERY-START-->
 <section class="chapter"><h2 class="chap">第11章・リアと休日</h2><div class="row"><img src="/img/gallery/ep11.webp" width="1024" height="819" alt="プラネタリウム" loading="lazy"><div class="txt"><p>アースガルズの星座は、元の世界とだいぶ違うようだよ。</p><p>創造神の趣味が反映されている世界で、ものすごく偏っているよ。</p><p>「牡牛座」じゃなくて「お肉座」だよ。</p></div></div></section>
+<section class="chapter"><h2 class="chap">第12章・リアと休日</h2><div class="row"><img src="/img/gallery/ep12.webp" width="1024" height="819" alt="プラネタリウム" loading="lazy"><div class="txt"><p>マリーちゃんは見た目少女だけど、教会幹部で、北方聖王国から派遣されているよ。</p><p>世界でも特異な地域ノクティアで100年以上暮らしているけど、</p><p>本人からしたら今回の件は人生最大の失態だよ。</p></div></div></section>
 
 <!--GALLERY-END-->
 <p class="pager"><a href="/gallery/">← 第1〜10章に戻る</a></p>
@@ -102,8 +103,9 @@
     heads.forEach((h, i) => link('#' + h.id, nums[i] + '章'));
     heads[0].closest('section').before(toc);
     // 「#ch9」付きのURLで直接開いた場合も、その章へ移動する
-    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
+
 </script>
 
 </body>
