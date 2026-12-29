@@ -275,3 +275,12 @@ dl.info dd{margin:0}
 @media (hover:hover) and (pointer:fine){.cgrid.is-chibi li:hover img{animation:ac-bounce .65s ease-in-out infinite}}
 .cgrid.is-chibi li:active img{animation:ac-bounce .65s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.cgrid.is-chibi li img{animation:none!important}}
+
+/* 最新イラスト(トップ) */
+.illusts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;margin:0 0 28px;padding:0;list-style:none}
+.illusts a{display:block;color:var(--ink);text-decoration:none}
+.illusts img,.illusts .ph{width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--indigo-deep);border:1px solid #2c3870;display:flex;align-items:center;justify-content:center;color:var(--ink-dim);font-size:14px}
+.illusts a:hover img,.illusts a:hover .ph{border-color:var(--brass)}
+.illusts .t{display:block;margin-top:10px;font-family:var(--serif);color:#fff;line-height:1.5}
+.illusts .c{display:block;font-size:13px;color:var(--ink-dim)}
+.illust-more{text-align:center;margin:0}
